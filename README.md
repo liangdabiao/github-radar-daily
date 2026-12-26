@@ -11,6 +11,9 @@
 
 依赖已全部整合到 `core/`，本仓库可独立运行，无需外部项目。
 
+
+<img width="1803" height="1109" alt="image" src="https://github.com/user-attachments/assets/3a8516fd-92a9-4d88-8c63-9e7ddec589ba" />
+
 ## 快速开始
 
 ```shell
