@@ -14,6 +14,21 @@
 
 <img width="1803" height="1109" alt="image" src="https://github.com/user-attachments/assets/3a8516fd-92a9-4d88-8c63-9e7ddec589ba" />
 
+## 怎样使用：
+在 codex/workbuddy等 agent ，对Agent命令 :
+
+制作定时任务和工作内容： GitHub - liangdabiao/github-radar-daily
+
+## 自定义内容
+
+对Agent命令修改内容:
+目前挑选的项目不是我需要的，我想要的是 关于炒股的github项目
+
+## 发布到免费Page
+
+除了 发布到 edgeone，用户也可以选择发到 cloudflare，或者不发布（直接本地浏览器打开）.
+目前我已经发布到网站：http://github-radar.liangdabiao.com/
+
 ## 快速开始
 
 ```shell
